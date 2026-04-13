@@ -1,0 +1,95 @@
+commit 0ccae55cba5f9a26c377c6e1ecfa4e15d3ea893c
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:12:02 2026 -0300
+
+    style(organizando e apefeisuando code)
+
+commit 1ebeec90e927229a2072a96144b75db2fb7d1348
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:11:03 2026 -0300
+
+    style(Colocando dados)
+
+commit 722d28855617e24e2de2c29f6988dae6a3cb876b
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:09:45 2026 -0300
+
+    style(definindo oque o site deve ter)
+
+commit 11a9b3d9a50d2a6625522a6d4d27b5d537b0bd90
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:08:08 2026 -0300
+
+    style(cirando pag contato e setando nome)
+
+commit 34431951f147908c76d83bb48b9c77158948c935
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:06:35 2026 -0300
+
+    style(organizei o code)
+
+commit 5d6d100bacd3e7202fc902aa1ee1cdc847f9dbec
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:06:02 2026 -0300
+
+    style(escrevi sobre min )
+
+commit 0573e4846f54ba8ef8c044dbe51b56039c2570d9
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 21:03:47 2026 -0300
+
+    style(commitei a pag sobre min,denovo)
+
+commit 0781d180c2d507236b2059312f53a2f2b0249384
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:30:32 2026 -0300
+
+    style(commitei a pag sobre min)
+
+commit 5ed58cf7f89fe9475abdfe59b39f3d130bff50f5
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:29:04 2026 -0300
+
+    docs(organizei o REDME)
+
+commit c780050ac78477488cee6e34888bca60c1c86ace
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:27:21 2026 -0300
+
+    docs(de lin-6 a 6)
+
+commit 0841b6e988e537a17dd8bef2cd6eaaf1e38148c1
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:26:39 2026 -0300
+
+    docs(de lin-5 a 5)
+
+commit e8db0700e23ce4293ca926c31b00f8c8a3d6bf25
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:23:48 2026 -0300
+
+    style(criando h2 resenha)
+
+commit 43650650b4df6add7a4bbce0161caf7cf7c779d6
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:21:52 2026 -0300
+
+    style(criando h2 proprietario:eu)
+
+commit 80ddb70a36a87ba8cde6238b7489be7d1758724d
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:19:46 2026 -0300
+
+    style(colocando nome na pag index)
+
+commit 4fb197efddc474cb69936619e43fea8fea5664fd
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 20:17:29 2026 -0300
+
+    style(criando titulo e subtitulo)
+
+commit f1bafae6af8ae7e24420bf66fabcad7fd7c0ed33
+Author: DHEIVE RODRIGUES FUCK <04787810081@senacrs.edu.br>
+Date:   Fri Mar 13 19:58:42 2026 -0300
+
+    docs(primeira comitada,criando o readme)

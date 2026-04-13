@@ -1,0 +1,1 @@
+aqui tem letras para ser lidas e observadas
